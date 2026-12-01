@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" preserveAspectRatio="xMidYMid meet">
+  <!-- CTA Button Background -->
+  <rect x="380" y="78" width="240" height="44" rx="8" fill="#09090B">
+    <animate attributeName="fill-opacity" values="1;0.9;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- CTA Button Text -->
+  <text x="500" y="108" font-family="Orbitron, sans-serif" font-size="12" font-weight="700" letter-spacing="0.16em" fill="#FAFAFA" text-anchor="middle">CONNECT &amp; BUILD</text>
+
+  <!-- Closing Motto -->
+  <text x="500" y="148" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500" letter-spacing="0.08em" fill="#27272A" text-anchor="middle">&ldquo;Learn deeply. Build consistently. Solve intelligently. Improve continuously.&rdquo;</text>
+
+  <!-- Subtle footer node -->
+  <circle cx="500" cy="60" r="3" fill="#09090B" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

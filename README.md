@@ -1,160 +1,245 @@
-<div align="center">
+<!--
+================================================================================
+  NATTU — AI ENGINEER | B.TECH AI & DATA SCIENCE
+  Neural Obsidian Monochrome GitHub Profile
+  Special Repository: nattu-s28/nattu-s28
+================================================================================
+-->
 
-<img src="assets/hero.svg" width="100%" alt="NATTU — Artificial Intelligence // Machine Learning"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero.svg" alt="Nattu — AI Engineer | Neural Obsidian Hero Banner" width="100%">
+  </picture>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nattu2728/">
+    <img src="https://img.shields.io/badge/LinkedIn-0E0E10?style=flat-square&logo=linkedin&logoColor=FFFFFF&labelColor=2E2E34" alt="LinkedIn">
+  </a>
+  <a href="https://nattu-s28.github.io/Simple-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-0E0E10?style=flat-square&logoColor=FFFFFF&labelColor=2E2E34" alt="Portfolio">
+  </a>
+  <a href="https://leetcode.com/u/Nattusiva/">
+    <img src="https://img.shields.io/badge/LeetCode-0E0E10?style=flat-square&logo=leetcode&logoColor=FFFFFF&labelColor=2E2E34" alt="LeetCode">
+  </a>
+  <a href="https://www.instagram.com/nattu_2728/">
+    <img src="https://img.shields.io/badge/Instagram-0E0E10?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=2E2E34" alt="Instagram">
+  </a>
+  <a href="mailto:vnadarajan15@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vnadarajan15@gmail.com-0E0E10?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=2E2E34" alt="Email">
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=20&duration=2800&pause=900&color=FF2020&center=true&vCenter=true&width=700&lines=Building+Intelligence+From+Data;Learning+Deeply.+Building+Consistently.;Future+AI+%26+ML+Engineer;Consistency+is+the+Key+to+Success" alt="Typing SVG"/>
+---
 
-</div>
+## 🧠 About Me
 
-<br/>
+<p align="center">
+B.Tech AI & Data Science student passionate about <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and building practical, data-driven software solutions. Focusing on Modern AI & real-world AI applications.
+</p>
 
-<div align="center">
-<img src="assets/profile-core.svg" width="100%" alt="NATTU Profile Core"/>
-</div>
+<blockquote align="center">
+  &ldquo;Learn deeply. Build consistently. Solve intelligently. Improve continuously.&rdquo;
+</blockquote>
 
-<br/>
+---
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-tech.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-tech-light.svg">
+    <img src="./assets/section-tech.svg" alt="Tech Stack Section Header" width="100%">
+  </picture>
+</p>
 
-### `TECH STACK`
-
-**LANGUAGES**
-
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=FF2020"/>
-
-**AI / MACHINE LEARNING**
-
-<img src="https://img.shields.io/badge/Scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=FF2020"/>
-
-**DEEP LEARNING**
-
-<img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=FF2020"/>
-
-**DATA SCIENCE**
-
-<img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=plotly&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Seaborn-000000?style=for-the-badge&logo=python&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=FF2020"/>
-
-**DATABASES**
-
-<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF2020"/>
-
-**WEB DEVELOPMENT**
-
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF2020"/>
-
-**FRAMEWORKS**
-
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=FF2020"/>
-
-**DEVOPS**
-
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FF2020"/>
-
-**DEV TOOLS**
-
-<img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-000000?style=for-the-badge&logo=jupyter&logoColor=FF2020"/>
-
-**CORE SKILLS**
-
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-000000?style=for-the-badge&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-000000?style=for-the-badge&logoColor=FF2020"/>
-<img src="https://img.shields.io/badge/Problem%20Solving-000000?style=for-the-badge&logoColor=FF2020"/>
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<div align="center">
-
-### `SOCIAL`
-
-<a href="https://github.com/nattu-s28"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FF2020&labelColor=000000"/></a>
-<a href="https://www.linkedin.com/in/nattu2728/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FF2020&labelColor=000000"/></a>
-<a href="https://www.instagram.com/nattu_2728/"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FF2020&labelColor=000000"/></a>
-<a href="https://leetcode.com/u/Nattusiva/"><img src="https://img.shields.io/badge/LEETCODE-000000?style=for-the-badge&logo=leetcode&logoColor=FF2020&labelColor=000000"/></a>
-<a href="https://nattu-s28.github.io/Simple-Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=FF2020&labelColor=000000"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="assets/github-header.svg" width="100%" alt="GitHub Telemetry"/>
-</div>
-<div align="center">
-<br/>
-
-<table width="100%">
-<tr>
-
-<td width="100%" valign="top">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nattu-s28&theme=dark&hide_border=true&background=00000000&stroke=FF2020&ring=FF2020&fire=FF2020&currStreakLabel=FF2020&sideLabels=FFEAEA&sideNums=FFEAEA&dates=661111" width="100%"/>
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td>
+      <h4 align="center">LANGUAGES</h4>
+      <p align="center">
+        <a href="https://www.python.org/">
+          <img src="https://img.shields.io/badge/Python-0E0E10?style=flat-square&logo=python&logoColor=FFFFFF&labelColor=2E2E34" alt="Python">
+        </a>
+        <a href="https://www.java.com/">
+          <img src="https://img.shields.io/badge/Java-0E0E10?style=flat-square&logo=java&logoColor=FFFFFF&labelColor=2E2E34" alt="Java">
+        </a>
+        <a href="https://www.mysql.com/">
+          <img src="https://img.shields.io/badge/SQL-0E0E10?style=flat-square&logo=mysql&logoColor=FFFFFF&labelColor=2E2E34" alt="SQL">
+        </a>
+      </p>
+    </td>
+    <td>
+      <h4 align="center">AI/ML &amp; DATA SCIENCE</h4>
+      <p align="center">
+        <a href="https://numpy.org/">
+          <img src="https://img.shields.io/badge/NumPy-0E0E10?style=flat-square&logo=numpy&logoColor=FFFFFF&labelColor=2E2E34" alt="NumPy">
+        </a>
+        <a href="https://pandas.pydata.org/">
+          <img src="https://img.shields.io/badge/Pandas-0E0E10?style=flat-square&logo=pandas&logoColor=FFFFFF&labelColor=2E2E34" alt="Pandas">
+        </a>
+        <a href="https://scipy.org/">
+          <img src="https://img.shields.io/badge/SciPy-0E0E10?style=flat-square&logoColor=FFFFFF&labelColor=2E2E34" alt="SciPy">
+        </a>
+        <a href="https://scikit-learn.org/">
+          <img src="https://img.shields.io/badge/Scikit--learn-0E0E10?style=flat-square&logoColor=FFFFFF&labelColor=2E2E34" alt="Scikit-learn">
+        </a>
+        <a href="https://www.tensorflow.org/">
+          <img src="https://img.shields.io/badge/TensorFlow-0E0E10?style=flat-square&logo=tensorflow&logoColor=FFFFFF&labelColor=2E2E34" alt="TensorFlow">
+        </a>
+        <a href="https://pytorch.org/">
+          <img src="https://img.shields.io/badge/PyTorch-0E0E10?style=flat-square&logo=pytorch&logoColor=FFFFFF&labelColor=2E2E34" alt="PyTorch">
+        </a>
+        <a href="https://matplotlib.org/">
+          <img src="https://img.shields.io/badge/Matplotlib-0E0E10?style=flat-square&logoColor=FFFFFF&labelColor=2E2E34" alt="Matplotlib">
+        </a>
+        <a href="https://seaborn.pydata.org/">
+          <img src="https://img.shields.io/badge/Seaborn-0E0E10?style=flat-square&logoColor=FFFFFF&labelColor=2E2E34" alt="Seaborn">
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h4 align="center">FRAMEWORKS</h4>
+      <p align="center">
+        <a href="https://flask.palletsprojects.com/">
+          <img src="https://img.shields.io/badge/Flask-0E0E10?style=flat-square&logo=flask&logoColor=FFFFFF&labelColor=2E2E34" alt="Flask">
+        </a>
+        <a href="https://react.dev/">
+          <img src="https://img.shields.io/badge/React-0E0E10?style=flat-square&logo=react&logoColor=FFFFFF&labelColor=2E2E34" alt="React">
+        </a>
+      </p>
+    </td>
+    <td>
+      <h4 align="center">DATABASES</h4>
+      <p align="center">
+        <a href="https://www.mysql.com/">
+          <img src="https://img.shields.io/badge/MySQL-0E0E10?style=flat-square&logo=mysql&logoColor=FFFFFF&labelColor=2E2E34" alt="MySQL">
+        </a>
+        <a href="https://firebase.google.com/">
+          <img src="https://img.shields.io/badge/Firebase-0E0E10?style=flat-square&logo=firebase&logoColor=FFFFFF&labelColor=2E2E34" alt="Firebase">
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h4 align="center">CLOUD &amp; DEVOPS</h4>
+      <p align="center">
+        <a href="https://git-scm.com/">
+          <img src="https://img.shields.io/badge/Git-0E0E10?style=flat-square&logo=git&logoColor=FFFFFF&labelColor=2E2E34" alt="Git">
+        </a>
+        <a href="https://github.com/">
+          <img src="https://img.shields.io/badge/GitHub-0E0E10?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=2E2E34" alt="GitHub">
+        </a>
+        <a href="https://www.docker.com/">
+          <img src="https://img.shields.io/badge/Docker-0E0E10?style=flat-square&logo=docker&logoColor=FFFFFF&labelColor=2E2E34" alt="Docker">
+        </a>
+      </p>
+    </td>
+    <td>
+      <h4 align="center">DEV TOOLS</h4>
+      <p align="center">
+        <a href="https://code.visualstudio.com/">
+          <img src="https://img.shields.io/badge/VS%20Code-0E0E10?style=flat-square&logo=visual-studio-code&logoColor=FFFFFF&labelColor=2E2E34" alt="VS Code">
+        </a>
+        <a href="https://jupyter.org/">
+          <img src="https://img.shields.io/badge/Jupyter-0E0E10?style=flat-square&logo=jupyter&logoColor=FFFFFF&labelColor=2E2E34" alt="Jupyter Notebook">
+        </a>
+      </p>
+    </td>
+  </tr>
 </table>
-<br/>
-</div>
-<img src="assets/divider.svg" width="100%"/>
 
-<div align="center">
-<img src="assets/leetcode-header.svg" width="100%" alt="LeetCode Command Center"/>
-</div>
+---
 
-<br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-telemetry.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-telemetry-light.svg">
+    <img src="./assets/section-telemetry.svg" alt="Telemetry Grid Section Header" width="100%">
+  </picture>
+</p>
 
-<img src="https://leetcard.jacoblin.cool/Nattusiva?theme=dark&font=Courier%20New&ext=heatmap" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-- `RANK` **2,057,436**  
-- `LANGUAGES USED` **Java · Python**
-- `LATEST BADGE` **50 Days Badge 2026**
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<div align="center">
-
-### `CURRENT MISSION`
-
-</div>
-
-<table width="100%">
-<tr><td width="30%"><b>CURRENTLY LEARNING</b></td><td>Machine Learning · Data Structures &amp; Algorithms</td></tr>
-<tr><td><b>CURRENTLY BUILDING</b></td><td>Machine learning projects · Real-world &amp; personal builds</td></tr>
-<tr><td><b>CURRENTLY EXPLORING</b></td><td>Artificial Intelligence · Deep Learning · AI Engineering · Practical model building</td></tr>
-<tr><td><b>NEXT TARGET</b></td><td>Become a highly skilled AI / ML Engineer by strengthening programming, mathematics, data analysis, machine learning, deep learning, and real-world project development</td></tr>
-<tr><td><b>PHILOSOPHY</b></td><td><i>"Learn deeply. Build consistently. Solve intelligently. Improve continuously."</i></td></tr>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://github.com/nattu-s28">
+        <img src="https://github-readme-stats.vercel.app/api?username=nattu-s28&show_icons=true&bg_color=050505&title_color=ffffff&text_color=d4d4d8&icon_color=ffffff&border_color=2e2e34&hide_border=false" alt="Nattu's GitHub Stats">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/nattu-s28">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nattu-s28&layout=compact&bg_color=050505&title_color=ffffff&text_color=d4d4d8&border_color=2e2e34&hide_border=false" alt="Top Languages">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/nattu-s28">
+        <img src="https://streak-stats.demolab.com/?user=nattu-s28&background=050505&border=2e2e34&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=d4d4d8&sideNums=d4d4d8&sideLabels=71717a&hide_border=false" alt="GitHub Streak">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/nattu-s28">
+        <img src="https://ghchart.rshah.org/nattu-s28" alt="Contribution Activity Graph">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://leetcode.com/u/Nattusiva/">
+        <img src="https://leetcard.jacoblin.cool/Nattusiva?ext=heatmap&theme=dark&font=JetBrains%20Mono" alt="LeetCode Card">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/nattu-s28">
+        <img src="https://komarev.com/ghpvc/?username=nattu-s28&label=Profile%20Views&color=0e0e10&style=flat-square&labelColor=2e2e34&color=ffffff" alt="Profile Views">
+      </a>
+    </td>
+  </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%"/>
+---
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
 
-#              Consistency is the Key to Success...!
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer.svg" alt="Footer CTA & Motto" width="100%">
+  </picture>
+</p>
 
-<img src="assets/footer.svg" width="100%" alt="Transmission Ending"/>
+<p align="center">
+  <a href="mailto:vnadarajan15@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vnadarajan15@gmail.com-0E0E10?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=2E2E34" alt="Email">
+  </a>
+  <a href="https://github.com/nattu-s28">
+    <img src="https://img.shields.io/badge/GitHub-nattu--s28-0E0E10?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=2E2E34" alt="GitHub Profile">
+  </a>
+</p>
 
-</div>
+<!--
+================================================================================
+  End of README.md — Neural Obsidian Profile
+  No GitHub Actions workflows included by design.
+================================================================================
+-->

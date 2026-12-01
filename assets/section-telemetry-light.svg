@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" preserveAspectRatio="xMidYMid meet">
+  <!-- Index Prefix -->
+  <text x="24" y="46" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" letter-spacing="0.10em" fill="#71717A" text-anchor="start">02 //</text>
+
+  <!-- Section Title -->
+  <text x="140" y="48" font-family="Chakra Petch, Orbitron, sans-serif" font-size="18" font-weight="700" letter-spacing="0.18em" fill="#09090B" text-anchor="start">TELEMETRY GRID</text>
+
+  <!-- Pulsing Status Node -->
+  <circle cx="24" cy="34" r="4" fill="#09090B">
+    <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Decorative Signal Dot -->
+  <circle cx="976" cy="34" r="2.5" fill="#09090B" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>
