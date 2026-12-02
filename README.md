@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
+
 <!--
 ================================================================================
   NATTU — AI ENGINEER | B.TECH AI & DATA SCIENCE
@@ -32,6 +40,14 @@
   </a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
+
 ---
 
 ## 🧠 About Me
@@ -45,6 +61,13 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
 </blockquote>
 
 ---
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -228,3 +251,11 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
   No GitHub Actions workflows included by design.
 ================================================================================
 -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider.svg" alt="Neural Divider" width="100%">
+  </picture>
+</p>
