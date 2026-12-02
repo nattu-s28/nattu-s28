@@ -175,12 +175,16 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
   <tr>
     <td>
       <a href="https://github.com/nattu-s28">
-        <img src="https://github-readme-stats.vercel.app/api?username=nattu-s28&show_icons=true&bg_color=050505&title_color=ffffff&text_color=d4d4d8&icon_color=ffffff&border_color=2e2e34&hide_border=false" alt="Nattu's GitHub Stats">
+        <img src="./profile/stats.svg"
+             alt="Nattu's GitHub Stats"
+             height="200">
       </a>
     </td>
     <td>
       <a href="https://github.com/nattu-s28">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nattu-s28&layout=compact&bg_color=050505&title_color=ffffff&text_color=d4d4d8&border_color=2e2e34&hide_border=false" alt="Top Languages">
+        <img src="./profile/top-langs.svg"
+             alt="Nattu's Top Languages"
+             height="200">
       </a>
     </td>
   </tr>
