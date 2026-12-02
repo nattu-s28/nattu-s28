@@ -184,22 +184,19 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
       </a>
     </td>
   </tr>
-  <tr>
-    <td>
+</table>
+<p align="center">
+  <picture>
       <a href="https://leetcode.com/u/Nattusiva/">
         <img src="https://leetcard.jacoblin.cool/Nattusiva?ext=heatmap&theme=dark&font=JetBrains%20Mono" alt="LeetCode Card">
       </a>
-    </td>
-    <td>
-      <a href="https://github.com/nattu-s28">
-        <img src="https://komarev.com/ghpvc/?username=nattu-s28&label=Profile%20Views&color=0e0e10&style=flat-square&labelColor=2e2e34&color=ffffff" alt="Profile Views">
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
+  </picture>
+</p>
+<p align="center">
+    <a href="https://github.com/nattu-s28">
+      <img src="https://komarev.com/ghpvc/?username=nattu-s28&label=Profile%20Views&color=0e0e10&style=flat-square&labelColor=2e2e34&color=ffffff" alt="Profile Views">
+    </a>
+</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg">
