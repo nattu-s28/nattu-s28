@@ -210,9 +210,9 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
 </table>
 <p align="center">
   <picture>
-      <a href="https://leetcode.com/u/Nattusiva/">
-        <img src="https://leetcard.jacoblin.cool/Nattusiva?ext=heatmap&theme=dark&font=JetBrains%20Mono" alt="LeetCode Card">
-      </a>
+    <a href="https://leetcode.com/u/Nattusiva/">
+      <img src="https://leetcard.jacoblin.cool/Nattusiva?ext=heatmap&theme=dark&font=JetBrains%20Mono" alt="LeetCode Card" width="100%">
+    </a>
   </picture>
 </p>
 <p align="center">
