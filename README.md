@@ -175,22 +175,6 @@ B.Tech AI & Data Science student passionate about <strong>Machine Learning</stro
   <tr>
     <td>
       <a href="https://github.com/nattu-s28">
-        <img src="./profile/stats.svg"
-             alt="Nattu's GitHub Stats"
-             height="200">
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/nattu-s28">
-        <img src="./profile/top-langs.svg"
-             alt="Nattu's Top Languages"
-             height="200">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/nattu-s28">
         <img src="https://streak-stats.demolab.com/?user=nattu-s28&background=050505&border=2e2e34&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=d4d4d8&sideNums=d4d4d8&sideLabels=71717a&hide_border=false" alt="GitHub Streak">
       </a>
     </td>
